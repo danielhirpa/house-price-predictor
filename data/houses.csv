@@ -1,0 +1,16 @@
+area_sqft,bedrooms,location,price
+950,2,Suburb,185000
+1200,2,Suburb,220000
+1450,3,Suburb,265000
+1800,3,Suburb,315000
+2100,4,Suburb,360000
+850,1,Downtown,240000
+1100,2,Downtown,295000
+1400,3,Downtown,375000
+1750,3,Downtown,450000
+2200,4,Downtown,540000
+1300,2,Riverside,250000
+1600,3,Riverside,305000
+1950,3,Riverside,365000
+2300,4,Riverside,420000
+2600,4,Riverside,470000
